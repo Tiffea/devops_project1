@@ -89,5 +89,12 @@ resource "aws_security_group" "devops1_db_sg" {
     protocol    = "udp"
     cidr_blocks = ["0.0.0.0/0"]
   }
+  ingress {
+    description = "connection point for node exporter"
+    from_port = 9100
+    to_port = 9100
+    protocol = "tcp"
+    security_groups = [aws_security_group.devops1_sg.id]
+  }
 }
 #!SECTION
