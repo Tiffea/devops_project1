@@ -68,3 +68,6 @@ terraform.tfvars
 md_files
 
 secret.yaml
+# Personal notes
+md_files/
+Claude outputs/
